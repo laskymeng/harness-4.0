@@ -1,0 +1,18 @@
+# Harness 4.0 - L1 情境层模板
+# 说明：复制到对应领域目录下使用
+
+current_context:
+  current_domain: "请填写领域ID"
+  scenario: "当前场景描述"
+  specific_task: "当前正在进行的任务"
+  phase: "任务阶段"
+  note: "备注信息"
+  
+pending_tasks:
+  - task: "任务1名称"
+    content: "任务内容描述"
+    status: "pending/进行中/就绪"
+
+key_context_snippets:
+  - "重要的上下文片段，简短记录"
+  - "用户的关键要求"

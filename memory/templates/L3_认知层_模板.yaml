@@ -1,0 +1,20 @@
+# Harness 4.0 - L3 认知层模板
+# 说明：复制到对应领域目录下使用
+
+domain_principles:
+  title: "该领域的核心原则"
+  principles:
+    - "做事原则1"
+    - "做事原则2"
+
+best_practices:
+  title: "最佳实践"
+  practices:
+    - "实践经验1"
+    - "实践经验2"
+
+pitfalls_learned:
+  title: "踩过的坑"
+  pitfalls:
+    - "坑1描述 + 怎么避免"
+    - "坑2描述 + 怎么避免"

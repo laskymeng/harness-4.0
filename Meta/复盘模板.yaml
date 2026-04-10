@@ -1,0 +1,13 @@
+# Harness 4.0 - 自动复盘模板
+
+standard_post_mortem:
+  template_version: "4.0"
+  
+  mandatory_fields:
+    - task_summary: "一句话总结这次做了什么"
+    - completed_items: "✅ 具体完成的列表"
+    - files_created: "创建了哪些文件"
+    - files_modified: "修改了哪些文件"
+    - key_learnings: "最重要的 3-5 条洞见"
+    - pitfalls: "踩了什么坑"
+    - next_actions: "下次继续做什么"

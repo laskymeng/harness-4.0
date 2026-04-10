@@ -1,0 +1,44 @@
+# Harness 4.0 - 领域注册中心
+# 说明：这是默认的基础领域，请根据你的实际情况添加/修改/删除
+
+domains:
+  - id: "general"
+    name: "通用对话"
+    description: "默认领域，闲聊、提问、不确定领域时使用"
+    status: "active"
+    memory_layers: true
+    
+  - id: "work"
+    name: "工作"
+    description: "工作相关任务：写报告、邮件、文档等"
+    status: "active"
+    memory_layers: true
+    
+  - id: "harness"
+    name: "系统自身"
+    description: "Harness 架构升级、记忆系统维护、自举"
+    status: "active"
+    memory_layers: true
+
+how_to_add_domain: >
+  添加你的自定义领域非常简单：
+  1. 在上面 domains 数组里加一条
+  2. 在 memory/ 下创建对应的文件夹
+  3. 复制 templates/ 里的 L1/L3 模板过去
+  4. 在 core.yaml 里加领域关键词即可
+
+examples:
+  - id: "writing"
+    name: "写作"
+    keywords: ["写文章", "博客", "文案", "小说"]
+  
+  - id: "coding"
+    name: "编程"
+    keywords: ["代码", "debug", "开发", "Python"]
+  
+  - id: "fitness"
+    name: "健身"
+    keywords: ["运动", "跑步", "健身", "减肥"]
+
+new_domain_template:
+  required_fields: ["id", "name", "description"]

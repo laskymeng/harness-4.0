@@ -1,0 +1,16 @@
+# Harness 4.0 - 会话检查点
+# 说明：断点续传，跨对话衔接核心
+
+checkpoint:
+  last_session: "YYYY-MM-DD"
+  summary: "欢迎使用 Harness 4.0"
+  current_milestone: "初次启动"
+
+  completed_items:
+    - "✅ Harness 4.0 初始化完成"
+
+  pending_items:
+    - "修改 core.yaml 中的用户画像"
+    - "创建你的第一个领域记忆"
+
+  next_session_continuation: "根据你的使用场景定制领域"
